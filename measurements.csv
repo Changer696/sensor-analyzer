@@ -1,6 +1,6 @@
 time,sens_type,value,unit
 10:00,temperature sensor,24,C
 10:00,voltage sensor,"4.82",V
-10:01,temperature sensor,28,C
-10:01,voltage sensor,5,V
+10:01,temperature sensor,65,C
+10:01,voltage sensor,12,a
 10:02,voltage sensor,abc,V
